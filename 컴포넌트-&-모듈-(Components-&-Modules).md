@@ -69,7 +69,7 @@
 > **Tag는 Button이 아닌 독립 컴포넌트**: 상태 라벨 + 경량 상호작용(선택/삭제) 중심. 디자인 토큰은 Button과 공유하되 API/의미는 분리.
 
 - **Purpose**: 선택/필터 상태를 라벨로 표시, 선택 토글/삭제
-- **Variants**: `default | selectable | deletable | filter | skill`
+- **Variants**: `default | selectable | filter | skill`
 - **Props(핵심)**
 
   ```ts
@@ -81,7 +81,7 @@
   }
   ```
 - **A11y**: 삭제 버튼에 `aria-label='태그 삭제: {label}'`
-- **Usage**: 항상 **TagGroup**으로 묶어 정렬/줄바꿈/일괄삭제 제공
+- **Usage**: 항상 **TagGroup**으로 묶어 정렬/줄바꿈/일괄삭제 제공. 삭제 버튼은 Button 컴포넌트의 icon variant를 사용.  
 
 ### 2.3 TagGroup (`components/common/TagGroup.tsx`)
 
