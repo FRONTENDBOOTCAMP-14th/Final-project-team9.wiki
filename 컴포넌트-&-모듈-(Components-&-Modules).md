@@ -49,7 +49,7 @@
 ### 2.1 Button (`components/common/Button.tsx`)
 
 - **Purpose**: 명확한 액션 트리거
-- **Variants**: `primary | secondary | ghost | danger | icon | cta`
+- **Variants**: `primary | secondary | icon`
 - **Props(핵심)**
 
   ```ts
