@@ -26,7 +26,7 @@
 - Infra & 배포: Vercel
 - 협업: GitHub, Figma
 
-[상세 기술 스택 보기](#기술-스택-(Tech-Stack))
+[상세 기술 스택 보기](https://github.com/FRONTENDBOOTCAMP-14th/Final-project-team9/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-(Tech-Stack))
 
 ---
 
