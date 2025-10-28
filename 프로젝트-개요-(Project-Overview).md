@@ -26,7 +26,7 @@
 - Infra & 배포: Vercel
 - 협업: GitHub, Figma
 
-[상세 기술 스택 보기](#기술-스택-tech-stack)
+[상세 기술 스택 보기](#기술-스택-(tech-stack))
 
 ---
 
